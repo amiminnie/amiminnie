@@ -1,5 +1,5 @@
 # $\text{\color{#ff6a7a}{ Hello, World! .✦ }\ }$          
-I'm $\text{\color{#ffe5ec}{Minusha}\ }$, or you could call me Minnie. I'm a $\text{\color{#b2c0ff}{q}\color{#ffd9fa}{u}\color{#ffffff}{e}\color{#ffd9fa}{e}\color{#b2c0ff}{r}}$ artist and a developer from Sri Lanka. I love a wide range of things from digital electronics to... cute animals :3 &nbsp; I'm learning Japanese and Toki Pona languages these days, which got me really interesting in linguistics as a whole.
+I'm $\text{\color{#ffe5ec}{Miniesha}\ }$, or you could call me Minnie. I'm a $\text{\color{#b2c0ff}{q}\color{#ffd9fa}{u}\color{#ffffff}{e}\color{#ffd9fa}{e}\color{#b2c0ff}{r}}$ artist and a developer from Sri Lanka. I love a wide range of things from digital electronics to... cute animals :3 &nbsp; I'm learning Japanese and Toki Pona languages these days, which got me really interesting in linguistics as a whole.
 
 <img src="https://skillicons.dev/icons?i=py,html,css,js,arduino" height="20" alt="Languages" align="right">
 
